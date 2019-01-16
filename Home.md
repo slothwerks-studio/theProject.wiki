@@ -1,11 +1,11 @@
-## theProject Wiki
+# theProject Wiki
 
-### General
+## General
 * Project Definition
 * Production Overview
 * Technology Stack
 
-### Discovery
+## Discovery
 * Research
 
 
