@@ -5,14 +5,20 @@ We will be building a web application that, in a broad sense, allows its users t
 
 #### The Problem
 It is sometimes difficult to...
-1. Connect with friends, find out their availability, and plan events.
-2. Connect with others who might share the same interests (for example, find a jogging partner)
+1. Connect with friends and find out their availability.
+2. Once connected, come to a consensus for a given activity.
+3. Connect with others who might share the same interests (for example, find a jogging partner) but who might be outside your immediate friend circle.
 
 #### Current Options
-* [Calendly](https://calendly.com/) allows users to create times and dates where one might be available, but it's not terribly interactive.  
+* [Calendly](https://calendly.com/) allows users to create times and dates when one might be available, but it's uni-directional and does not allow discussion / interaction beyond the posted items.
 * [Meetup](https://www.meetup.com/) allows users to create events and connect with others via common interests, but this is done through a broader group and lacks support for small, informal, or spur-of-the-moment events.
-* [Google Calendar](https://calendar.google.com/calendar/) allows one to create a calendar that might show when one is available, but the interface is not terribly user-friendly and the process is tedious.
-* [Facebook](https://www.facebook.com/), of course, gives us the social media aspect we're looking for, but it's overkill for what we're trying to accomplish.
+* [Google Calendar](https://calendar.google.com/calendar/) allows one to create a calendar that might show when one is available, but the interface is limited (only a few items fit at a time) and is designed for personal use, not for social interaction.
+* [Facebook](https://www.facebook.com/), of course, gives us the social media aspect we're looking for, but it's overkill for what we're trying to accomplish and, while great for communication, lacks the availability features we need.
 
-#### The Goal
-If we can somehow take the simplicity of Calendly, combine it with the interest components of Meetup, and throw in some basic social media aspects... this might be what we would be looking for.
+#### Another Solution
+
+The availability issue seems to be the easiest to tackle directly.  If I have a schedule book for all of my friends (and they all have mine), I know when everyone is available.  This eliminates the "hey, are you busy tonight?" type questions so often asked when trying to plan an event or activity.  Google Calendar shows us what we're doing and when.  We want a calendar that shows the opposite:  when we're __not__ doing something.
+
+__*The Availability Calendar*__
+
+Details TBA
