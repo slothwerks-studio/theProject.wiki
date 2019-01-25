@@ -17,8 +17,20 @@ It is sometimes difficult to...
 
 #### Another Solution
 
-The availability issue seems to be the easiest to tackle directly.  If I have a schedule book for all of my friends (and they all have mine), I know when everyone is available.  This eliminates the "hey, are you busy tonight?" type questions so often asked when trying to plan an event or activity.  Google Calendar shows us what we're doing and when.  We want a calendar that shows the opposite:  when we're __not__ doing something.
+The availability issue seems to be the easiest to tackle directly.  If I have a schedule book for all of my friends (and they all have mine), I know when everyone is available.  This eliminates the "hey, are you busy tonight?" type questions so often asked when trying to plan an event or activity.  Google Calendar shows us what we're doing and when.  We want a calendar that shows the opposite:  it displays when we're __not__ doing something.
 
 __*The Availability Calendar*__
+
+* Shows dates and times when the user is available for activities.
+* Specific time slots can be shared with specific users.
+* In general, the calendar is shown only to those other platform users who have been approved by the user
+* Easy search to locate approved users who are available at specific dates and times
+* Ability to choose all or some of those users for activities
+
+__*Gamifying Consensus*__
+
+Details TBA
+
+__*Broadcasting To a Larger Audience*__
 
 Details TBA
