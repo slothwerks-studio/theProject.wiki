@@ -1,12 +1,6 @@
 # theProject Wiki
 
-## General
-* Project Definition
-* Production Overview
-* Technology Stack
-
-## Discovery
-* Research
+*NOTE:* theProject team is now handling several projects at once, each of which have their own repo and Wiki.
 
 
 
